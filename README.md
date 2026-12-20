@@ -1,7 +1,9 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" alt="Leonardo Galgano, AI &amp; Robotics, Autonomous Systems" width="100%">
-</picture>
+<a href="https://github.com/IntelligentSystemsLabUTV/hackathon-physical-ai">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+    <img src="assets/banner-light.svg" alt="Leonardo Galgano, AI &amp; Robotics, Autonomous Systems. A robot dog is told to find a fire hydrant, walks past a plant and a person, and stops at the hydrant." width="100%">
+  </picture>
+</a>
 
 I build software for autonomous systems, from perception on driverless race cars to command and control for ground rovers.
 
