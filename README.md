@@ -1,9 +1,9 @@
 # 👨‍💻 About me
 - 👋 Hi, I’m Leonardo Galgano (@ilGalghi).
 - 🎓 **MSc student in AI and Robotics** & BSc in Computer Engineering @ Sapienza University of Rome.
-- 🏎️ Autonomous Driving Engineer @ **[Sapienza Fast Charge](https://sapienzafastcharge.it/)** (Formula SAE Driverless): CV, SLAM, Sensor Fusion.
-- 🚀 Co-Founder & CTO @ **[Telcedo](https://www.telcedo.com/)**: AI-powered Industrial Digital Twins.
-- 🏆 **Achievements:** Back-to-back 1st Place Winner at **Reply Student Tech Clash** (2024 & 2025) focusing on Agentic AI, multi-agent workflows, and RAG architectures.
+- 🤖 Research Scholar @ **University of Rome Tor Vergata**: command and control system for autonomous ground rovers (ROS2, NVIDIA Jetson, QGroundControl).
+- 🏎️ Previously 3 years @ **[Sapienza Fast Charge](https://sapienzafastcharge.it/)** (Formula Student Driverless): CV, SLAM, Sensor Fusion, Control. Competed at Formula SAE Italy 2025 and Formula Student Spain 2026.
+- 🏆 **Achievements:** 3 hackathon wins in a row with AI agents: **Reply Student Tech Clash** (2024 & 2025) and **[Hack Nation @ Rome AI Tech Week](https://github.com/dalonzoo/HackNationEco)** (2026).
 - 🎯 **Currently focusing on:** C++, Python, Rust, ROS2.
 
 📍 Rome, Italy 🇮🇹
@@ -31,6 +31,7 @@
 
 # 🛠️ Tools & Environments
 [![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black&style=for-the-badge)](https://www.linux.org/)
+[![NVIDIA Jetson](https://img.shields.io/badge/NVIDIA%20Jetson-76B900?logo=nvidia&logoColor=white&style=for-the-badge)](https://developer.nvidia.com/embedded-computing)
 [![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white&style=for-the-badge)](https://www.docker.com/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white&style=for-the-badge)](https://github.com/)
 [![Jupyter](https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=black&style=for-the-badge)](https://jupyter.org/)
