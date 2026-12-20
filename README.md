@@ -15,7 +15,6 @@ I build software for autonomous systems, from perception on driverless race cars
 - 🎓 **Studying:** MSc in AI and Robotics @ Sapienza University of Rome, after a BSc in Computer Engineering.
 - 🏎️ **Before:** 3 years @ [Sapienza Fast Charge](https://sapienzafastcharge.it/) (Formula Student Driverless) on CV, SLAM, sensor fusion and control. Competed at Formula SAE Italy 2025 and Formula Student Spain 2026.
 - 🏆 **Hackathons:** 3 wins in a row with AI agents: Reply Student Tech Clash 2024 and 2025, [Hack Nation @ Rome AI Tech Week](https://github.com/dalonzoo/HackNationEco) 2026.
-- 🎯 **Focus:** C++, Python, ROS2.
 
 ### Stack
 
